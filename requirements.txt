@@ -1,4 +1,4 @@
-nltk==3.9.1
+nltk==3.9.3
 streamlit
 openai
 python-dotenv==1.0.1
